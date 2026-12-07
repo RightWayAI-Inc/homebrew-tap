@@ -17,6 +17,6 @@ brew install --cask polaris-agent
 
 ## Direct Download (DMG)
 
-- **Latest Release (`v0.10.18`)**: [Download Polaris Agent for macOS (Apple Silicon)](https://downloads.polarisloop.ai/releases/v0.10.18/Polaris-Agent-0.10.18-macOS-arm64.dmg)
+- **Latest Release (`v0.10.19`)**: [Download Polaris Agent for macOS (Apple Silicon)](https://downloads.polarisloop.ai/releases/v0.10.19/Polaris-Agent-0.10.19-macOS-arm64.dmg)
 
 Polaris Agent includes built-in signed automatic updates once installed.
