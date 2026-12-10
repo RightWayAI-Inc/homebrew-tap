@@ -1,8 +1,8 @@
 cask "polaris-agent" do
-  version "0.10.21"
-  sha256 "2c27ff08674a6a3b307c17de69fbea5a0e5e976d84a54ec1ce6d01c5caba00be"
+  version "0.10.22"
+  sha256 "a1b3aa404ded659658505720948bfcf971bdf9627c7fdf40cddc443d6a35f446"
 
-  url "https://downloads.polarisloop.ai/releases/v0.10.21/Polaris-Agent-0.10.21-macOS-arm64.dmg"
+  url "https://downloads.polarisloop.ai/releases/v0.10.22/Polaris-Agent-0.10.22-macOS-arm64.dmg"
   depends_on arch: :arm64
   name "Polaris Agent"
   desc "Local-first AI coding and multi-agent desktop workspace"
