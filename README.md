@@ -2,6 +2,8 @@
 
 Official Homebrew tap for **Polaris Agent** (macOS Apple Silicon, Apple-notarized).
 
+[RightWayAI, Inc.](https://getpolaris.us/about/) develops [Polaris](https://getpolaris.us/) and its privacy gateway, [Polaris-Mist](https://getpolaris.us/mist/api/).
+
 ## Install via Homebrew
 
 ```bash
